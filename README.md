@@ -3,15 +3,13 @@
 Tab Snoozer is a Chrome extension that helps you manage your browser tabs by allowing you to "snooze" them for a set period. Once snoozed, the tab will close and reopen automatically at the specified time.
 
 ## Features
-- Snooze the current tab for:
-  - 1 Hour
-  - 1 Day
-  - 1 Week
+- Snooze the current tab for 1 hour, until 1 PM (before noon), until tomorrow at 9 AM, in two days at 9 AM, until Saturday at 9 AM, or until Monday at 9 AM.
+- Choose a custom date and time or set a recurring snooze for selected days of the week.
 - Automatically reopens snoozed tabs at the selected time.
 - Provides a fallback mechanism (heartbeat) to ensure tabs reopen even if alarms fail.
 ## How It Works
 1. Open the extension popup by clicking the extension icon.
-2. Select the snooze duration (1 Hour, 1 Day, or 1 Week).
+2. Select one of the context-aware snooze options, choose a custom date and time, or set a recurring snooze.
 3. The current tab's URL is saved to Chrome storage and scheduled for reopening using Chrome alarms.
 4. At the scheduled time:
    - The tab is reopened automatically.
@@ -33,7 +31,7 @@ The extension now offers dynamic, context‑aware snooze choices that adapt to t
   - 2️⃣ **Two Days** – snoozes until the day after tomorrow (9 AM).
 
 - **Weekend planning**
-  - 🏖️ **Until Saturday** – snoozes until Saturday morning (10 AM).
+  - 🏖️ **Until Saturday** – snoozes until Saturday morning (9 AM).
   - 💼 **Until Monday** – snoozes until Monday morning (9 AM).
 
 All options are regenerated each minute so they stay current.
@@ -97,5 +95,5 @@ Your privacy is our priority. This extension:
 
 ## Usage
 1. Click the Tab Snoozer icon in the Chrome toolbar.
-2. Select a snooze duration.
+2. Select a smart snooze option, choose a custom date and time, or set a recurring snooze.
 3. Let Tab Snoozer handle the rest!
